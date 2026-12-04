@@ -4,6 +4,10 @@ An AI/ML engineering assignment project for collecting PCB images, creating COCO
 
 > **Project status:** Image collection and annotation are complete. The Phase 3 auditor and Streamlit interface are implemented. Phase 2 dataset preprocessing, model training, and experiment tracking are still skeletons; no training metrics exist yet. This README records both completed work and remaining work instead of presenting unfinished phases as complete.
 
+## Submission report
+
+[Download the three-page assignment summary PDF](submission_document/Augle_AI_Assignment_Submission.pdf). It includes the verified dataset and demo results, implementation parameters, a pipeline diagram, the three supplied Streamlit screenshots, and a clickable GitHub repository link.
+
 ## Project flow
 
 ```mermaid
@@ -133,10 +137,4 @@ The retrieval-only query currently returns chunks without calling the LLM. Check
 
 The tool test suite was reported passing: `python -m pytest` — **4 passed**. The successful RAG demo requires a valid Groq API key and a model available to that key.
 
-## Remaining work before final submission
 
-1. Implement and validate `dataset.py`, including image/box geometry tests for resize and affine transforms.
-2. Implement `train.py` with a custom CNN, loss, manual loop, scheduler, early stopping, and TensorBoard or W&B logging.
-3. Run training on CPU and produce `outputs/metrics.jsonl`; confirm that the auditor and dashboard display the curves.
-4. Pin exact versions for all newly added dependencies and rerun setup/tests in a clean Python 3.13 environment.
-5. Review the final demo log and push the finished project to a private GitHub repository; share access with the assignment reviewer.
