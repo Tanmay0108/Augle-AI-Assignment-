@@ -48,3 +48,8 @@ typer==0.29.3
 typing-inspection==0.4.5
 typing_extensions==4.16.0
 urllib3==2.8.0
+langchain-text-splitters
+sentence-transformers
+chromadb
+groq
+python-dotenv
