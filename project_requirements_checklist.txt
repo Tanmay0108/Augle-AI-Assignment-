@@ -1,0 +1,172 @@
+==============================================================================
+AUGLE AI - AI INTERN ASSIGNMENT (AI / ML ENGINEERING TRACK)
+PROJECT REQUIREMENTS CHECKLIST
+==============================================================================
+Source: Augle_AI_AI_Intern_Assignment.pdf (3 pages)
+Rule for this file: Sections 1-6 contain ONLY what the PDF states.
+Section 7 lists things the PDF does NOT specify (my own decisions).
+Tick each [ ] as you verify it in your code.
+
+------------------------------------------------------------------------------
+1. OVERVIEW (from PDF)
+------------------------------------------------------------------------------
+Title        : AI Intern Assignment - Automated Curation, Vision Training
+               & LLM Data Auditing
+Track        : AI / ML Engineering
+Duration     : 2 Days
+Difficulty   : Advanced
+Format       : Individual
+Objective    : Build an end-to-end intelligent data pipeline:
+               - scrape raw data
+               - auto-generate annotations with a foundation model
+               - train a custom PyTorch model from scratch
+               - build an LLM-driven RAG system to audit the dataset and
+                 training metrics
+They are looking for: clean architecture, mathematical correctness in data
+handling, and the ability to link complex AI systems together.
+
+------------------------------------------------------------------------------
+2. DELIVERABLES (exact files from PDF)
+------------------------------------------------------------------------------
+[ ] collect_and_annotate.py : Playwright scraper + zero-shot foundation-model
+                              annotation script
+                              (PDF text wraps the name as "collect_and_annotate.p / y")
+[ ] dataset.py              : Custom PyTorch Dataset class with ALL OpenCV
+                              preprocessing logic
+[ ] train.py                : Training loop, custom CNN architecture, LR
+                              scheduler, and W&B / TensorBoard hooks
+[ ] llm_auditor.py          : Complete RAG pipeline with tool-calling
+                              implementation and demo queries
+[ ] requirements.txt        : Strict versioning of every dependency
+                              (pin EXACT versions)
+[ ] README.md               : Professional documentation: setup guide,
+                              architecture notes, and sample outputs
+
+------------------------------------------------------------------------------
+3. PHASE 1 - AUTOMATED COLLECTION & ZERO-SHOT ANNOTATION
+   (Playwright, Advanced Dataset Curation, 3D / Pose / Defect Context)
+------------------------------------------------------------------------------
+3.1 Browser Automation
+[ ] Use Playwright to systematically scrape AT LEAST 150 high-resolution images
+[ ] Target a complex object category
+    (PDF examples: industrial robotic arms, circuit boards, human poses)
+
+3.2 Auto-Labeling Pipeline
+[ ] Python script using an open-source foundational vision model
+    (PDF examples: Grounding DINO, SAM)
+[ ] Automatically detect objects and generate annotations
+    (bounding boxes and/or segmentation masks)
+
+3.3 Dataset Structuring
+[ ] Output saved STRICTLY in COCO JSON format
+[ ] Validate schema compliance BEFORE proceeding to Phase 2
+
+3.4 Preprocessing
+[ ] OpenCV transformation pipeline for:
+      - resizing
+      - normalization
+      - affine augmentations
+[ ] Bounding boxes and masks adjust CORRECTLY under ALL applied transformations
+
+------------------------------------------------------------------------------
+4. PHASE 2 - CUSTOM PYTORCH TRAINING & TRACKING
+   (Advanced PyTorch / TensorFlow, Model Optimization, Reproducibility)
+------------------------------------------------------------------------------
+4.1 Custom DataLoader
+[ ] PyTorch Dataset / DataLoader written from scratch
+[ ] Parser correctly reads and yields samples from the COCO JSON format
+
+4.2 Model Architecture
+[ ] Custom CNN architecture
+[ ] Do NOT use a pre-built ResNet or similar off-the-shelf backbone
+[ ] Justify architectural decisions in README:
+      - depth
+      - kernel sizes
+      - skip connections
+
+4.3 Custom Training Loop
+[ ] Manual PyTorch training loop (NO Trainer wrappers)
+[ ] Must include:
+      - custom loss function
+      - LR Scheduler
+      - Early Stopping logic
+
+4.4 Experiment Tracking
+[ ] Integrate Weights & Biases (W&B) OR TensorBoard
+[ ] Track loss / metric curves
+[ ] Log augmented sample images at each epoch checkpoint
+
+------------------------------------------------------------------------------
+5. PHASE 3 - AGENTIC RAG DATA AUDITOR
+   (RAG Pipelines, LLM Tool Calling, Intelligent Automation)
+------------------------------------------------------------------------------
+5.1 Auditor Context & Ingestion
+[ ] LLM workflow that ingests BOTH:
+      - the COCO JSON annotation file
+      - the training metrics log
+[ ] Chunk and embed documents into a vector store for retrieval
+
+5.2 Complex RAG Query Interface
+[ ] User can query the dataset's statistical health in natural language
+[ ] Retrieval must ground responses with relevant chunks from the
+    annotation data
+
+5.3 Tool Calling / Function Calling
+[ ] LLM has access to a custom Python tool that parses and computes areas
+    from the JSON
+[ ] PDF example capabilities: identify suspiciously small bounding boxes,
+    or class imbalance
+[ ] Demonstrate AT LEAST TWO distinct tool-call scenarios in the final demo
+
+------------------------------------------------------------------------------
+6. EVALUATION CRITERIA & SUBMISSION (from PDF)
+------------------------------------------------------------------------------
+Criterion                                                        Weight
+- Data Engineering & Geometry: accuracy of OpenCV transformations
+  and COCO JSON formatting                                         25%
+- Deep Learning Architecture: correct management of gradients,
+  device placement, and backpropagation                            30%
+- LLM & Agentic Logic: successful function/tool calling and
+  RAG over structured JSON                                         25%
+- Software Engineering: decoupled functions, PEP-8 compliance,
+  full reproducibility                                             20%
+
+Submission:
+[ ] Push final code to a PRIVATE GitHub repository
+[ ] Share access with them BEFORE the deadline
+[ ] Include at least ONE end-to-end demo run in the README with LOGGED OUTPUTS
+
+------------------------------------------------------------------------------
+7. NOT SPECIFIED IN THE PDF - MY OWN DECISIONS (fill in as I decide)
+------------------------------------------------------------------------------
+These are NOT requirements from the PDF. They are open choices.
+
+[ ] Deadline date/time (PDF does not give one)
+[ ] Object category chosen: ______________________
+[ ] Website(s) to scrape (check robots.txt / terms / image licensing): ______
+[ ] Foundation model chosen (Grounding DINO / SAM / other): ______________
+[ ] Annotation type: boxes only / masks only / both: ______________
+[ ] CNN task (classification / detection / segmentation / other): ________
+[ ] Metrics to track: ______________________
+[ ] LLM provider/model for auditor (must support tool calling): __________
+[ ] Embedding model + vector store: ______________________
+[ ] Framework: PyTorch (the PDF's Phase 2 title mentions "PyTorch / TensorFlow"
+    but the body requires PyTorch Dataset/DataLoader and a PyTorch loop)
+[ ] Hardware available (GPU or CPU only): ______________________
+
+------------------------------------------------------------------------------
+8. QUALITY BAR (derived from the grading criteria above)
+------------------------------------------------------------------------------
+[ ] Reproducibility: fixed random seeds, pinned versions, documented setup
+[ ] Correct device placement (model, inputs, targets on same device)
+[ ] Correct gradient handling (zero_grad, backward, step, scheduler step,
+    eval mode / no_grad during validation)
+[ ] Code split into small decoupled functions, PEP-8 compliant
+[ ] Geometry unit checks: transformed boxes/masks verified visually or by test
+[ ] COCO validation step runs and passes before training starts
+[ ] README contains: setup guide, architecture notes + justification,
+    sample outputs, end-to-end demo run with logs
+
+==============================================================================
+END OF CHECKLIST
+==============================================================================
