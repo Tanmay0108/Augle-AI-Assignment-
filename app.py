@@ -4,11 +4,12 @@ from __future__ import annotations
 
 import json
 import os
-from pathlib import Path
 from typing import Any
 
+import numpy as np
 import pandas as pd
 import plotly.express as px
+import plotly.graph_objects as go
 import streamlit as st
 from dotenv import load_dotenv
 
@@ -19,10 +20,10 @@ from llm_auditor import (
     bbox_area_stats,
     build_index,
     class_imbalance_report,
+    configured_groq_model,
     load_audit_sources,
     load_coco,
     load_embedding_model,
-    training_summary,
 )
 
 
@@ -33,6 +34,15 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 load_dotenv()
+st.markdown(
+    """<style>
+    .block-container { padding-top: 1.8rem; padding-bottom: 2rem; }
+    h1 { font-size: 2.15rem !important; letter-spacing: -0.035em; }
+    [data-testid="stMetric"] { background: #151D30; padding: 1rem; border-radius: 0.8rem; }
+    [data-testid="stMetricLabel"] { color: #9EABC3; }
+    </style>""",
+    unsafe_allow_html=True,
+)
 
 SAMPLE_QUESTIONS = (
     "Is the dataset class-balanced?",
@@ -124,15 +134,25 @@ def _show_overview(coco: dict[str, Any], metrics: list[dict[str, Any]]) -> None:
             )
             chart = px.bar(
                 chart_data,
-                x="Class",
-                y="Annotations",
+                x="Annotations",
+                y="Class",
+                orientation="h",
                 color="Class",
                 text="Annotations",
                 template="plotly_dark",
                 color_discrete_sequence=px.colors.qualitative.Set2,
             )
-            chart.update_layout(showlegend=False, height=340, margin=dict(t=20, b=20))
-            st.plotly_chart(chart, use_container_width=True)
+            chart.update_layout(
+                showlegend=False,
+                height=250,
+                margin=dict(t=4, b=4, l=4, r=12),
+            )
+            chart.update_traces(textposition="outside", cliponaxis=False)
+            st.plotly_chart(
+                chart,
+                use_container_width=True,
+                config={"displayModeBar": False},
+            )
         else:
             st.info("No annotations are available for the class chart.")
 
@@ -145,16 +165,40 @@ def _show_overview(coco: dict[str, Any], metrics: list[dict[str, Any]]) -> None:
                 for annotation in annotations
                 if len(annotation.get("bbox", [])) >= 4
             ]
-            histogram = px.histogram(
-                x=area_values,
-                nbins=36,
-                log_x=True,
-                labels={"x": "Area (px², log scale)", "y": "Boxes"},
-                template="plotly_dark",
-                color_discrete_sequence=["#36CFC9"],
+            bin_edges = np.logspace(
+                np.log10(min(area_values)),
+                np.log10(max(area_values)),
+                num=25,
             )
-            histogram.update_layout(height=340, margin=dict(t=20, b=20))
-            st.plotly_chart(histogram, use_container_width=True)
+            counts, edges = np.histogram(area_values, bins=bin_edges)
+            centers = np.sqrt(edges[:-1] * edges[1:])
+            histogram = go.Figure(
+                go.Bar(
+                    x=centers,
+                    y=counts,
+                    width=np.diff(edges),
+                    marker_color="#36CFC9",
+                    customdata=np.column_stack((edges[:-1], edges[1:])),
+                    hovertemplate=(
+                        "%{y} boxes<br>Area: %{customdata[0]:,.0f}–"
+                        "%{customdata[1]:,.0f} px²<extra></extra>"
+                    ),
+                )
+            )
+            histogram.update_layout(
+                template="plotly_dark",
+                height=250,
+                margin=dict(t=4, b=4, l=4, r=12),
+                xaxis_title="Box area (px², log scale)",
+                yaxis_title="Boxes",
+                bargap=0.04,
+            )
+            histogram.update_xaxes(type="log")
+            st.plotly_chart(
+                histogram,
+                use_container_width=True,
+                config={"displayModeBar": False},
+            )
         else:
             st.info("No bounding box areas are available for the histogram.")
 
@@ -180,12 +224,16 @@ def _show_overview(coco: dict[str, Any], metrics: list[dict[str, Any]]) -> None:
                 template="plotly_dark",
                 color_discrete_sequence=["#36CFC9", "#FFB86B"],
             )
-            loss_chart.update_layout(height=320, margin=dict(t=20, b=20))
-            st.plotly_chart(loss_chart, use_container_width=True)
+            loss_chart.update_layout(height=260, margin=dict(t=4, b=4))
+            st.plotly_chart(
+                loss_chart,
+                use_container_width=True,
+                config={"displayModeBar": False},
+            )
         else:
-            st.info("The metrics log has no training or validation loss values.")
+            st.caption("Training loss curves will appear when epoch metrics are available.")
     else:
-        st.info("No metrics log found. Training loss curves will appear when metrics.jsonl exists.")
+        st.caption("Training loss curves will appear when epoch metrics are available.")
 
 
 def _answer_question(
@@ -222,17 +270,16 @@ def _answer_question(
 
 def main() -> None:
     st.title("PCB Dataset Health Auditor")
-    st.caption("Inspect annotations, review training health, and ask grounded questions.")
+    st.caption("A compact view of annotation balance, box sizes, and training progress.")
 
     with st.sidebar:
-        st.markdown("### Data sources")
+        st.markdown("### Data")
         coco_path = st.text_input("COCO annotations", str(DEFAULT_COCO_PATH))
         metrics_path = st.text_input("Training metrics", str(DEFAULT_METRICS_PATH))
-        top_k = st.slider("Retrieved chunks", min_value=1, max_value=12, value=6)
-        rerank = st.toggle("Cross-encoder reranking", value=False)
-        model_name = st.text_input(
-            "Groq model", os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
-        )
+        with st.expander("Search settings"):
+            top_k = st.slider("Retrieved chunks", min_value=1, max_value=12, value=6)
+            rerank = st.toggle("Cross-encoder reranking", value=False)
+            model_name = st.text_input("Groq model", configured_groq_model())
         if st.button("Re-ingest", type="primary", use_container_width=True):
             cached_vector_store.clear()
             try:
@@ -244,9 +291,6 @@ def main() -> None:
 
         if not os.getenv("GROQ_API_KEY"):
             st.warning("GROQ_API_KEY is missing. Add it to .env to ask questions.")
-        if not Path(metrics_path).is_file():
-            st.warning("Metrics file is missing. Training metrics will be reported as unavailable.")
-
     try:
         coco, metrics = _load_page_data(coco_path, metrics_path)
     except Exception as error:
@@ -261,10 +305,16 @@ def main() -> None:
     if "pending_question" not in st.session_state:
         st.session_state.pending_question = None
 
-    button_columns = st.columns(4, gap="small")
+    button_columns = st.columns(2, gap="small")
     for index, question in enumerate(SAMPLE_QUESTIONS):
-        if button_columns[index].button(question, use_container_width=True):
+        if button_columns[index % 2].button(
+            question,
+            use_container_width=True,
+            key=f"sample_question_{index}",
+        ):
             st.session_state.pending_question = question
+        if index % 2 == 1 and index < len(SAMPLE_QUESTIONS) - 1:
+            button_columns = st.columns(2, gap="small")
 
     for message in st.session_state.chat_history:
         with st.chat_message(message["role"]):

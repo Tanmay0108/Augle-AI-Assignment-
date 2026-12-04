@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+from functools import lru_cache
 import hashlib
 import json
 import os
@@ -19,6 +20,14 @@ DEFAULT_METRICS_PATH = Path("outputs/metrics.jsonl")
 VECTOR_PATH = Path("outputs/vector_store")
 QUERY_PREFIX = "Represent this sentence for searching relevant passages: "
 EMBEDDING_MODEL = "BAAI/bge-small-en-v1.5"
+DEFAULT_GROQ_MODEL = "openai/gpt-oss-120b"
+LEGACY_GROQ_MODEL = "llama-3.3-70b-versatile"
+
+
+def configured_groq_model() -> str:
+    """Return the configured model, replacing the retired default if present."""
+    model = os.getenv("GROQ_MODEL", DEFAULT_GROQ_MODEL)
+    return DEFAULT_GROQ_MODEL if model == LEGACY_GROQ_MODEL else model
 
 
 def _source_hash(coco_path: Path, metrics_path: Path) -> str:
@@ -165,6 +174,7 @@ class ChromaCosineStore:
         return rows
 
 
+@lru_cache(maxsize=1)
 def _embedder() -> Any:
     try:
         from sentence_transformers import SentenceTransformer
@@ -416,7 +426,7 @@ def ask(
         load_dotenv()
         from groq import Groq
         client = Groq(api_key=os.getenv("GROQ_API_KEY"))
-        model = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+        model = configured_groq_model()
         for _ in range(4):
             response = client.chat.completions.create(model=model, messages=messages, temperature=0, tools=TOOL_SCHEMAS, tool_choice="auto")
             message = response.choices[0].message
@@ -446,7 +456,7 @@ def ask(
 def _demo(coco_path: Path, metrics_path: Path, rerank: bool) -> list[dict[str, Any]]:
     store = build_index(coco_path, metrics_path)
     queries = [
-        "What does the dataset overview say about images and annotations?",
+        "Dataset overview: total images, total annotations, category count, and category counts.",
         "Find boxes that cover at most 0.5 percent of their image.",
         "Report class imbalance across categories.",
         "Summarize training metrics and the best epoch.",
