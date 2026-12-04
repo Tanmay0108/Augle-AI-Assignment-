@@ -1,0 +1,507 @@
+2026-12-04 14:45:13 [INFO] Starting Playwright scrape: target=5, existing=0, needed=5
+2026-12-04 14:45:21 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Printed_circuit_boards) attempt 1/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Printed_circuit_boards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Printed_circuit_boards", waiting until "domcontentloaded"
+
+2026-12-04 14:45:23 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Printed_circuit_boards) attempt 2/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Printed_circuit_boards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Printed_circuit_boards", waiting until "domcontentloaded"
+
+2026-12-04 14:45:26 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Printed_circuit_boards) attempt 3/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Printed_circuit_boards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Printed_circuit_boards", waiting until "domcontentloaded"
+
+2026-12-04 14:45:32 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Motherboards) attempt 1/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Motherboards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Motherboards", waiting until "domcontentloaded"
+
+2026-12-04 14:45:33 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Motherboards) attempt 2/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Motherboards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Motherboards", waiting until "domcontentloaded"
+
+2026-12-04 14:45:36 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Motherboards) attempt 3/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Motherboards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Motherboards", waiting until "domcontentloaded"
+
+2026-12-04 14:45:42 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Computer_motherboards) attempt 1/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Computer_motherboards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Computer_motherboards", waiting until "domcontentloaded"
+
+2026-12-04 14:45:44 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Computer_motherboards) attempt 2/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Computer_motherboards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Computer_motherboards", waiting until "domcontentloaded"
+
+2026-12-04 14:45:47 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Computer_motherboards) attempt 3/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Computer_motherboards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Computer_motherboards", waiting until "domcontentloaded"
+
+2026-12-04 14:45:53 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Graphics_cards) attempt 1/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Graphics_cards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Graphics_cards", waiting until "domcontentloaded"
+
+2026-12-04 14:45:54 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Graphics_cards) attempt 2/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Graphics_cards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Graphics_cards", waiting until "domcontentloaded"
+
+2026-12-04 14:45:58 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Graphics_cards) attempt 3/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Graphics_cards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Graphics_cards", waiting until "domcontentloaded"
+
+2026-12-04 14:46:04 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Arduino) attempt 1/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Arduino
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Arduino", waiting until "domcontentloaded"
+
+2026-12-04 14:46:05 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Arduino) attempt 2/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Arduino
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Arduino", waiting until "domcontentloaded"
+
+2026-12-04 14:46:08 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Arduino) attempt 3/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Arduino
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Arduino", waiting until "domcontentloaded"
+
+2026-12-04 14:46:14 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Raspberry_Pi) attempt 1/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Raspberry_Pi
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Raspberry_Pi", waiting until "domcontentloaded"
+
+2026-12-04 14:46:16 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Raspberry_Pi) attempt 2/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Raspberry_Pi
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Raspberry_Pi", waiting until "domcontentloaded"
+
+2026-12-04 14:46:19 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Raspberry_Pi) attempt 3/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Raspberry_Pi
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Raspberry_Pi", waiting until "domcontentloaded"
+
+2026-12-04 14:46:25 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Expansion_cards) attempt 1/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Expansion_cards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Expansion_cards", waiting until "domcontentloaded"
+
+2026-12-04 14:46:26 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Expansion_cards) attempt 2/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Expansion_cards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Expansion_cards", waiting until "domcontentloaded"
+
+2026-12-04 14:46:29 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Expansion_cards) attempt 3/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Expansion_cards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Expansion_cards", waiting until "domcontentloaded"
+
+2026-12-04 14:46:35 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Sound_cards) attempt 1/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Sound_cards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Sound_cards", waiting until "domcontentloaded"
+
+2026-12-04 14:46:37 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Sound_cards) attempt 2/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Sound_cards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Sound_cards", waiting until "domcontentloaded"
+
+2026-12-04 14:46:40 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Sound_cards) attempt 3/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Sound_cards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Sound_cards", waiting until "domcontentloaded"
+
+2026-12-04 14:46:46 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Network_interface_cards) attempt 1/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Network_interface_cards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Network_interface_cards", waiting until "domcontentloaded"
+
+2026-12-04 14:46:48 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Network_interface_cards) attempt 2/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Network_interface_cards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Network_interface_cards", waiting until "domcontentloaded"
+
+2026-12-04 14:46:51 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Network_interface_cards) attempt 3/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Network_interface_cards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Network_interface_cards", waiting until "domcontentloaded"
+
+2026-12-04 14:46:57 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Electronic_circuit_boards) attempt 1/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Electronic_circuit_boards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Electronic_circuit_boards", waiting until "domcontentloaded"
+
+2026-12-04 14:46:58 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Electronic_circuit_boards) attempt 2/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Electronic_circuit_boards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Electronic_circuit_boards", waiting until "domcontentloaded"
+
+2026-12-04 14:47:01 [WARNING] Navigation error (https://commons.wikimedia.org/wiki/Category:Electronic_circuit_boards) attempt 3/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://commons.wikimedia.org/wiki/Category:Electronic_circuit_boards
+Call log:
+  - navigating to "https://commons.wikimedia.org/wiki/Category:Electronic_circuit_boards", waiting until "domcontentloaded"
+
+2026-12-04 14:47:08 [INFO] Primary source (Wikimedia) yielded 0 candidate URLs.
+2026-12-04 14:47:08 [WARNING] Primary source yielded 0/5 valid images; falling back to Internet Archive.
+2026-12-04 14:47:09 [WARNING] Navigation error (https://archive.org/search?query=printed+circuit+board+PCB&and%5B%5D=mediatype%3A%22image%22) attempt 1/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://archive.org/search?query=printed+circuit+board+PCB&and%5B%5D=mediatype%3A%22image%22
+Call log:
+  - navigating to "https://archive.org/search?query=printed+circuit+board+PCB&and%5B%5D=mediatype%3A%22image%22", waiting until "domcontentloaded"
+
+2026-12-04 14:47:10 [WARNING] Navigation error (https://archive.org/search?query=printed+circuit+board+PCB&and%5B%5D=mediatype%3A%22image%22) attempt 2/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://archive.org/search?query=printed+circuit+board+PCB&and%5B%5D=mediatype%3A%22image%22
+Call log:
+  - navigating to "https://archive.org/search?query=printed+circuit+board+PCB&and%5B%5D=mediatype%3A%22image%22", waiting until "domcontentloaded"
+
+2026-12-04 14:47:13 [WARNING] Navigation error (https://archive.org/search?query=printed+circuit+board+PCB&and%5B%5D=mediatype%3A%22image%22) attempt 3/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://archive.org/search?query=printed+circuit+board+PCB&and%5B%5D=mediatype%3A%22image%22
+Call log:
+  - navigating to "https://archive.org/search?query=printed+circuit+board+PCB&and%5B%5D=mediatype%3A%22image%22", waiting until "domcontentloaded"
+
+2026-12-04 14:47:19 [WARNING] Navigation error (https://archive.org/search?query=motherboard+circuit+board&and%5B%5D=mediatype%3A%22image%22) attempt 1/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://archive.org/search?query=motherboard+circuit+board&and%5B%5D=mediatype%3A%22image%22
+Call log:
+  - navigating to "https://archive.org/search?query=motherboard+circuit+board&and%5B%5D=mediatype%3A%22image%22", waiting until "domcontentloaded"
+
+2026-12-04 14:47:21 [WARNING] Navigation error (https://archive.org/search?query=motherboard+circuit+board&and%5B%5D=mediatype%3A%22image%22) attempt 2/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://archive.org/search?query=motherboard+circuit+board&and%5B%5D=mediatype%3A%22image%22
+Call log:
+  - navigating to "https://archive.org/search?query=motherboard+circuit+board&and%5B%5D=mediatype%3A%22image%22", waiting until "domcontentloaded"
+
+2026-12-04 14:47:24 [WARNING] Navigation error (https://archive.org/search?query=motherboard+circuit+board&and%5B%5D=mediatype%3A%22image%22) attempt 3/3: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://archive.org/search?query=motherboard+circuit+board&and%5B%5D=mediatype%3A%22image%22
+Call log:
+  - navigating to "https://archive.org/search?query=motherboard+circuit+board&and%5B%5D=mediatype%3A%22image%22", waiting until "domcontentloaded"
+
+2026-12-04 14:47:30 [INFO] Fallback source (Internet Archive) yielded 0 URLs.
+2026-12-04 14:47:31 [INFO] Scraping complete. Total images: 0
+2026-12-04 14:49:52 [INFO] Starting Playwright scrape: target=5, existing=0, needed=5
+2026-12-04 14:49:55 [INFO] Primary source (Wikimedia) yielded 195 candidate URLs.
+2026-12-04 14:52:52 [WARNING] Primary source yielded 0/5 valid images; falling back to Internet Archive.
+2026-12-04 14:53:00 [INFO] Fallback source (Internet Archive) yielded 0 URLs.
+2026-12-04 14:53:00 [INFO] Scraping complete. Total images: 0
+2026-12-04 15:01:27 [INFO] Starting Playwright scrape: target=5, existing=0, needed=5
+2026-12-04 15:01:29 [INFO] Primary source (Wikimedia) yielded 195 candidate URLs.
+2026-12-04 15:01:32 [INFO] [wikimedia] Saved (1/5): pcb_9e997a0877d5.jpg
+2026-12-04 15:01:34 [INFO] [wikimedia] Saved (2/5): pcb_1eaf5e12a9da.jpg
+2026-12-04 15:01:34 [INFO] [wikimedia] Saved (3/5): pcb_4d4c91b252ef.jpg
+2026-12-04 15:01:35 [INFO] [wikimedia] Saved (4/5): pcb_2cf448f9cbd8.jpg
+2026-12-04 15:01:36 [INFO] [wikimedia] Saved (5/5): pcb_90f882464b2b.jpg
+2026-12-04 15:01:37 [INFO] Scraping complete. Total images: 5
+2026-12-04 15:01:37 [INFO] Annotation start: total=5, cached=0, pending=5
+2026-12-04 15:01:37 [INFO] Loading IDEA-Research/grounding-dino-tiny on CPU...
+2026-12-04 15:02:18 [INFO] Annotated [1/5] pcb_1eaf5e12a9da.jpg (1280x1001) -> 2 boxes in 32.78s
+2026-12-04 15:02:55 [INFO] Annotated [2/5] pcb_2cf448f9cbd8.jpg (1280x853) -> 3 boxes in 36.11s
+2026-12-04 15:03:29 [INFO] Annotated [3/5] pcb_4d4c91b252ef.jpg (1280x961) -> 1 boxes in 34.20s
+2026-12-04 15:04:02 [INFO] Annotated [4/5] pcb_90f882464b2b.jpg (1280x1707) -> 0 boxes in 32.92s
+2026-12-04 15:04:30 [INFO] Annotated [5/5] pcb_9e997a0877d5.jpg (1280x1014) -> 3 boxes in 28.19s
+2026-12-04 15:04:30 [INFO] COCO saved to outputs\annotations.json | images=5 | annotations=9 | mean_time=32.84s/img | class_counts={'capacitor': 6, 'connector': 2, 'chip': 1}
+2026-12-04 15:13:54 [INFO] Starting Playwright scrape: target=5, existing=0, needed=5
+2026-12-04 15:14:01 [INFO] Primary source (Wikimedia) yielded 198 candidate URLs.
+2026-12-04 15:14:02 [INFO] [wikimedia] Saved (1/5): pcb_3e9c8b5224ba.jpg
+2026-12-04 15:14:03 [INFO] [wikimedia] Saved (2/5): pcb_1bfa5abd3d35.jpg
+2026-12-04 15:14:03 [INFO] [wikimedia] Saved (3/5): pcb_0c8d2d535b0c.jpg
+2026-12-04 15:14:03 [INFO] [wikimedia] Saved (4/5): pcb_4640b777e3b3.jpg
+2026-12-04 15:14:05 [INFO] [wikimedia] Saved (5/5): pcb_651ef00a7919.jpg
+2026-12-04 15:14:06 [INFO] Scraping complete. Total images: 5
+2026-12-04 15:14:06 [INFO] Annotation start: total=5, cached=0, pending=5
+2026-12-04 15:14:06 [INFO] Loading IDEA-Research/grounding-dino-tiny on CPU...
+2026-12-04 15:14:25 [INFO] Annotated [1/5] pcb_0c8d2d535b0c.jpg (1280x691) -> 1 boxes in 16.77s
+2026-12-04 15:14:46 [INFO] Annotated [2/5] pcb_1bfa5abd3d35.jpg (1280x658) -> 2 boxes in 20.85s
+2026-12-04 15:15:07 [INFO] Annotated [3/5] pcb_3e9c8b5224ba.jpg (1280x669) -> 2 boxes in 20.94s
+2026-12-04 15:15:32 [INFO] Annotated [4/5] pcb_4640b777e3b3.jpg (1280x873) -> 1 boxes in 25.19s
+2026-12-04 15:15:58 [INFO] Annotated [5/5] pcb_651ef00a7919.jpg (1280x1008) -> 0 boxes in 25.92s
+2026-12-04 15:15:58 [INFO] COCO saved to outputs\annotations.json | images=5 | annotations=6 | mean_time=21.94s/img | class_counts={'connector': 4, 'chip': 2}
+2026-12-04 15:19:36 [INFO] Annotation start: total=5, cached=0, pending=5
+2026-12-04 15:19:36 [INFO] Loading IDEA-Research/grounding-dino-tiny on CPU...
+2026-12-04 15:28:10 [INFO] Annotated [1/5] pcb_0c8d2d535b0c.jpg (1280x691) -> 1 boxes in 510.13s
+2026-12-04 15:28:15 [INFO] Annotated [2/5] pcb_1bfa5abd3d35.jpg (1280x658) -> 5 boxes in 5.54s
+2026-12-04 15:28:21 [INFO] Annotated [3/5] pcb_3e9c8b5224ba.jpg (1280x669) -> 2 boxes in 5.44s
+2026-12-04 15:28:27 [INFO] Annotated [4/5] pcb_4640b777e3b3.jpg (1280x873) -> 1 boxes in 6.03s
+2026-12-04 15:28:34 [INFO] Annotated [5/5] pcb_651ef00a7919.jpg (1280x1008) -> 1 boxes in 7.52s
+2026-12-04 15:28:34 [INFO] COCO saved to outputs\annotations.json | images=5 | annotations=10 | mean_time=106.93s/img | class_counts={'connector': 6, 'chip': 2, 'capacitor': 2}
+2026-12-04 15:34:01 [INFO] Starting Playwright scrape: target=160, existing=5, needed=155
+2026-12-04 15:34:06 [WARNING] Blocked by robots.txt: https://commons.wikimedia.org/w/index.php?title=Category:Computer_motherboards&filefrom=OpenBoard-Am335X.png#mw-category-media
+2026-12-04 15:34:35 [WARNING] Blocked by robots.txt: https://commons.wikimedia.org/w/index.php?title=Category:Printed_circuit_boards&filefrom=DELL-Dell+charger+PCB+down.JPG#mw-category-media
+2026-12-04 15:34:36 [INFO] Primary source (Wikimedia) yielded 575 candidate URLs.
+2026-12-04 15:34:37 [INFO] [wikimedia] Saved (6/160): pcb_3e9c8b5224ba.jpg
+2026-12-04 15:34:38 [INFO] [wikimedia] Saved (7/160): pcb_1bfa5abd3d35.jpg
+2026-12-04 15:34:38 [INFO] [wikimedia] Saved (8/160): pcb_0c8d2d535b0c.jpg
+2026-12-04 15:34:39 [INFO] [wikimedia] Saved (9/160): pcb_4640b777e3b3.jpg
+2026-12-04 15:34:39 [INFO] [wikimedia] Saved (10/160): pcb_651ef00a7919.jpg
+2026-12-04 15:34:39 [INFO] [wikimedia] Saved (11/160): pcb_d1728a3106b6.jpg
+2026-12-04 15:34:41 [INFO] [wikimedia] Saved (12/160): pcb_4e685bc54b53.jpg
+2026-12-04 15:34:43 [INFO] [wikimedia] Saved (13/160): pcb_7d1b97f42cf6.jpg
+2026-12-04 15:34:44 [INFO] [wikimedia] Saved (14/160): pcb_957b8690f811.jpg
+2026-12-04 15:34:44 [INFO] [wikimedia] Saved (15/160): pcb_8255aec94c6a.jpg
+2026-12-04 15:34:45 [INFO] [wikimedia] Saved (16/160): pcb_39e6f1146039.jpg
+2026-12-04 15:34:45 [INFO] [wikimedia] Saved (17/160): pcb_cb7785404a3b.jpg
+2026-12-04 15:34:46 [INFO] [wikimedia] Saved (18/160): pcb_54294fd886c9.jpg
+2026-12-04 15:34:46 [INFO] [wikimedia] Saved (19/160): pcb_9171ac184374.jpg
+2026-12-04 15:34:47 [INFO] [wikimedia] Saved (20/160): pcb_5a7a24420781.jpg
+2026-12-04 15:34:47 [INFO] [wikimedia] Saved (21/160): pcb_fce927b4466c.jpg
+2026-12-04 15:34:48 [INFO] [wikimedia] Saved (22/160): pcb_3ab24121ce35.jpg
+2026-12-04 15:34:48 [INFO] [wikimedia] Saved (23/160): pcb_dbff586588bb.jpg
+2026-12-04 15:34:48 [INFO] [wikimedia] Saved (24/160): pcb_02db6d276f70.jpg
+2026-12-04 15:34:50 [INFO] [wikimedia] Saved (25/160): pcb_edaa49fa7a62.jpg
+2026-12-04 15:34:51 [INFO] [wikimedia] Saved (26/160): pcb_b51e6918b78b.jpg
+2026-12-04 15:34:51 [INFO] [wikimedia] Saved (27/160): pcb_1f88e5df9b28.jpg
+2026-12-04 15:34:52 [INFO] [wikimedia] Saved (28/160): pcb_da5893d4e26e.jpg
+2026-12-04 15:34:52 [INFO] [wikimedia] Saved (29/160): pcb_46ff7b44daad.jpg
+2026-12-04 15:34:53 [INFO] [wikimedia] Saved (30/160): pcb_45c79aa5eb55.jpg
+2026-12-04 15:34:57 [INFO] [wikimedia] Saved (31/160): pcb_ae1e62b09ff6.jpg
+2026-12-04 15:34:57 [INFO] [wikimedia] Saved (32/160): pcb_94de9c366fa8.jpg
+2026-12-04 15:34:58 [INFO] [wikimedia] Saved (33/160): pcb_ed1c6e012478.jpg
+2026-12-04 15:34:58 [INFO] [wikimedia] Saved (34/160): pcb_50c44dc8474a.jpg
+2026-12-04 15:35:00 [INFO] [wikimedia] Saved (35/160): pcb_cb1d60f35311.jpg
+2026-12-04 15:35:01 [INFO] [wikimedia] Saved (36/160): pcb_22a9cb8eb810.jpg
+2026-12-04 15:35:02 [INFO] [wikimedia] Saved (37/160): pcb_f9191adb07df.jpg
+2026-12-04 15:35:03 [INFO] [wikimedia] Saved (38/160): pcb_f7cd77edf966.jpg
+2026-12-04 15:35:04 [INFO] [wikimedia] Saved (39/160): pcb_3ef433e7ff5f.jpg
+2026-12-04 15:35:07 [INFO] [wikimedia] Saved (40/160): pcb_44ac4918005e.jpg
+2026-12-04 15:35:09 [INFO] [wikimedia] Saved (41/160): pcb_6dd237dc76d6.jpg
+2026-12-04 15:35:10 [INFO] [wikimedia] Saved (42/160): pcb_f9141ef0e72e.jpg
+2026-12-04 15:35:12 [INFO] [wikimedia] Saved (43/160): pcb_e4d4c35e9d75.jpg
+2026-12-04 15:35:13 [INFO] [wikimedia] Saved (44/160): pcb_48acc2d82113.jpg
+2026-12-04 15:35:13 [INFO] [wikimedia] Saved (45/160): pcb_b0ce85de5171.jpg
+2026-12-04 15:35:14 [INFO] [wikimedia] Saved (46/160): pcb_81387a2a40d4.jpg
+2026-12-04 15:35:14 [INFO] [wikimedia] Saved (47/160): pcb_34e7ab8debf6.jpg
+2026-12-04 15:35:16 [INFO] [wikimedia] Saved (48/160): pcb_8f0d783f39ae.jpg
+2026-12-04 15:35:16 [INFO] [wikimedia] Saved (49/160): pcb_1df4ff61f719.jpg
+2026-12-04 15:35:16 [INFO] [wikimedia] Saved (50/160): pcb_02d723ae3522.jpg
+2026-12-04 15:35:20 [INFO] [wikimedia] Saved (51/160): pcb_27bc17901dc2.jpg
+2026-12-04 15:35:20 [INFO] [wikimedia] Saved (52/160): pcb_a849491d43ba.jpg
+2026-12-04 15:35:21 [INFO] [wikimedia] Saved (53/160): pcb_b3d42f63d821.jpg
+2026-12-04 15:35:22 [INFO] [wikimedia] Saved (54/160): pcb_f1ccb4a09017.jpg
+2026-12-04 15:35:22 [INFO] [wikimedia] Saved (55/160): pcb_9e438d9cd7be.jpg
+2026-12-04 15:35:24 [INFO] [wikimedia] Saved (56/160): pcb_ffa0f0c094e3.jpg
+2026-12-04 15:35:24 [INFO] [wikimedia] Saved (57/160): pcb_27c151c14223.jpg
+2026-12-04 15:35:25 [INFO] [wikimedia] Saved (58/160): pcb_e2ab2c06022f.jpg
+2026-12-04 15:35:25 [INFO] [wikimedia] Saved (59/160): pcb_ae13e5548687.jpg
+2026-12-04 15:35:25 [INFO] [wikimedia] Saved (60/160): pcb_9ed3c707f120.jpg
+2026-12-04 15:35:26 [INFO] [wikimedia] Saved (61/160): pcb_ee22ca1bfcb1.jpg
+2026-12-04 15:35:26 [INFO] [wikimedia] Saved (62/160): pcb_cf5628428c43.jpg
+2026-12-04 15:35:27 [INFO] [wikimedia] Saved (63/160): pcb_805bf9165629.jpg
+2026-12-04 15:35:27 [INFO] [wikimedia] Saved (64/160): pcb_466d2f43592d.jpg
+2026-12-04 15:35:28 [INFO] [wikimedia] Saved (65/160): pcb_32f0c79dc61a.jpg
+2026-12-04 15:35:28 [INFO] [wikimedia] Saved (66/160): pcb_5c770ef3cdb9.jpg
+2026-12-04 15:35:29 [INFO] [wikimedia] Saved (67/160): pcb_0c81fd6c215c.jpg
+2026-12-04 15:35:29 [INFO] [wikimedia] Saved (68/160): pcb_e9fc91379057.jpg
+2026-12-04 15:35:30 [INFO] [wikimedia] Saved (69/160): pcb_e5f920141d07.jpg
+2026-12-04 15:35:30 [INFO] [wikimedia] Saved (70/160): pcb_7f15a0676243.jpg
+2026-12-04 15:35:30 [INFO] [wikimedia] Saved (71/160): pcb_7fa18d6af720.jpg
+2026-12-04 15:35:31 [INFO] [wikimedia] Saved (72/160): pcb_0ae21b86408f.jpg
+2026-12-04 15:35:31 [INFO] [wikimedia] Saved (73/160): pcb_8b884086e642.jpg
+2026-12-04 15:35:34 [INFO] [wikimedia] Saved (74/160): pcb_7a44846827b1.jpg
+2026-12-04 15:35:34 [INFO] [wikimedia] Saved (75/160): pcb_28fe4aa14180.jpg
+2026-12-04 15:35:35 [INFO] [wikimedia] Saved (76/160): pcb_ade39be17764.jpg
+2026-12-04 15:35:36 [INFO] [wikimedia] Saved (77/160): pcb_8dade9dcc93e.jpg
+2026-12-04 15:35:37 [INFO] [wikimedia] Saved (78/160): pcb_9223283d39ca.jpg
+2026-12-04 15:35:37 [INFO] [wikimedia] Saved (79/160): pcb_96775e4ff7cb.jpg
+2026-12-04 15:35:38 [INFO] [wikimedia] Saved (80/160): pcb_9cc86d4880ff.jpg
+2026-12-04 15:35:39 [INFO] [wikimedia] Saved (81/160): pcb_4258bdbcb2d1.jpg
+2026-12-04 15:35:39 [INFO] [wikimedia] Saved (82/160): pcb_9aa0c4ca71a8.jpg
+2026-12-04 15:35:40 [INFO] [wikimedia] Saved (83/160): pcb_1c8f68e16ce5.jpg
+2026-12-04 15:35:40 [INFO] [wikimedia] Saved (84/160): pcb_2acd0ef67169.jpg
+2026-12-04 15:35:41 [INFO] [wikimedia] Saved (85/160): pcb_79ddc962a61e.jpg
+2026-12-04 15:35:41 [INFO] [wikimedia] Saved (86/160): pcb_7cf6c015e772.jpg
+2026-12-04 15:35:42 [INFO] [wikimedia] Saved (87/160): pcb_b1ef1bae8a34.jpg
+2026-12-04 15:35:42 [INFO] [wikimedia] Saved (88/160): pcb_7b0094ef42bc.jpg
+2026-12-04 15:35:42 [INFO] [wikimedia] Saved (89/160): pcb_738c555355fb.jpg
+2026-12-04 15:35:45 [INFO] [wikimedia] Saved (90/160): pcb_a4a5efb7c5f6.jpg
+2026-12-04 15:35:45 [INFO] [wikimedia] Saved (91/160): pcb_ee767a89910d.jpg
+2026-12-04 15:35:47 [INFO] [wikimedia] Saved (92/160): pcb_76b2c53a4270.jpg
+2026-12-04 15:35:49 [INFO] [wikimedia] Saved (93/160): pcb_8508c564b25d.jpg
+2026-12-04 15:35:49 [INFO] [wikimedia] Saved (94/160): pcb_908f8876a557.jpg
+2026-12-04 15:35:49 [INFO] [wikimedia] Saved (95/160): pcb_dece7e895887.jpg
+2026-12-04 15:35:50 [INFO] [wikimedia] Saved (96/160): pcb_69e960bb407e.jpg
+2026-12-04 15:35:50 [INFO] [wikimedia] Saved (97/160): pcb_7b81a236d07f.jpg
+2026-12-04 15:35:51 [INFO] [wikimedia] Saved (98/160): pcb_079520668654.jpg
+2026-12-04 15:35:51 [INFO] [wikimedia] Saved (99/160): pcb_eba21cb81775.jpg
+2026-12-04 15:35:52 [INFO] [wikimedia] Saved (100/160): pcb_f24289ce4b44.jpg
+2026-12-04 15:35:52 [INFO] [wikimedia] Saved (101/160): pcb_feb58c14b50b.jpg
+2026-12-04 15:35:54 [INFO] [wikimedia] Saved (102/160): pcb_f7a9deb891d2.jpg
+2026-12-04 15:35:55 [INFO] [wikimedia] Saved (103/160): pcb_28af27d6363f.jpg
+2026-12-04 15:35:56 [INFO] [wikimedia] Saved (104/160): pcb_e7356645f930.jpg
+2026-12-04 15:35:56 [INFO] [wikimedia] Saved (105/160): pcb_240d50a973c0.jpg
+2026-12-04 15:35:57 [INFO] [wikimedia] Saved (106/160): pcb_f2558d311f20.jpg
+2026-12-04 15:35:57 [INFO] [wikimedia] Saved (107/160): pcb_f689ad9b69cf.jpg
+2026-12-04 15:35:58 [INFO] [wikimedia] Saved (108/160): pcb_fd227f3621ea.jpg
+2026-12-04 15:36:00 [INFO] [wikimedia] Saved (109/160): pcb_1548a2b6a34f.jpg
+2026-12-04 15:36:00 [INFO] [wikimedia] Saved (110/160): pcb_b38c1cc8ef01.jpg
+2026-12-04 15:36:02 [INFO] [wikimedia] Saved (111/160): pcb_3a4ac2870eed.jpg
+2026-12-04 15:36:04 [INFO] [wikimedia] Saved (112/160): pcb_832646743020.jpg
+2026-12-04 15:36:05 [INFO] [wikimedia] Saved (113/160): pcb_0bdaa83f3c6e.jpg
+2026-12-04 15:36:05 [INFO] [wikimedia] Saved (114/160): pcb_4c239777ed30.jpg
+2026-12-04 15:36:06 [INFO] [wikimedia] Saved (115/160): pcb_0063283b69e7.jpg
+2026-12-04 15:36:08 [INFO] [wikimedia] Saved (116/160): pcb_6abeeb32b029.jpg
+2026-12-04 15:36:08 [INFO] [wikimedia] Saved (117/160): pcb_3ed716dfe606.jpg
+2026-12-04 15:36:09 [INFO] [wikimedia] Saved (118/160): pcb_e5e8a82e7928.jpg
+2026-12-04 15:36:09 [INFO] [wikimedia] Saved (119/160): pcb_4ef348ff5cff.jpg
+2026-12-04 15:36:10 [INFO] [wikimedia] Saved (120/160): pcb_ddab0f4d5682.jpg
+2026-12-04 15:36:10 [INFO] [wikimedia] Saved (121/160): pcb_21d70add4450.jpg
+2026-12-04 15:36:11 [INFO] [wikimedia] Saved (122/160): pcb_280247548b71.jpg
+2026-12-04 15:36:14 [INFO] [wikimedia] Saved (123/160): pcb_bb0a1929762b.jpg
+2026-12-04 15:36:15 [INFO] [wikimedia] Saved (124/160): pcb_67999545707d.jpg
+2026-12-04 15:36:18 [INFO] [wikimedia] Saved (125/160): pcb_bcf392603da7.jpg
+2026-12-04 15:36:20 [INFO] [wikimedia] Saved (126/160): pcb_7e2d3fcffdfd.jpg
+2026-12-04 15:36:21 [INFO] [wikimedia] Saved (127/160): pcb_c9c7e4f89aad.jpg
+2026-12-04 15:36:23 [INFO] [wikimedia] Saved (128/160): pcb_2a954d6a0895.jpg
+2026-12-04 15:36:24 [INFO] [wikimedia] Saved (129/160): pcb_a28f78f3d13a.jpg
+2026-12-04 15:36:26 [INFO] [wikimedia] Saved (130/160): pcb_e94f0a392ff7.jpg
+2026-12-04 15:36:29 [INFO] [wikimedia] Saved (131/160): pcb_f36dc3af3735.jpg
+2026-12-04 15:36:32 [INFO] [wikimedia] Saved (132/160): pcb_0dc941bb947d.jpg
+2026-12-04 15:36:33 [INFO] [wikimedia] Saved (133/160): pcb_d0f9c83c26e1.jpg
+2026-12-04 15:36:34 [INFO] [wikimedia] Saved (134/160): pcb_706854a39e4e.jpg
+2026-12-04 15:36:36 [INFO] [wikimedia] Saved (135/160): pcb_18e81bdd25b4.jpg
+2026-12-04 15:36:37 [INFO] [wikimedia] Saved (136/160): pcb_03ca97a1901e.jpg
+2026-12-04 15:36:39 [INFO] [wikimedia] Saved (137/160): pcb_39551afe0433.jpg
+2026-12-04 15:36:40 [INFO] [wikimedia] Saved (138/160): pcb_18045af58754.jpg
+2026-12-04 15:36:42 [INFO] [wikimedia] Saved (139/160): pcb_c89ae3a876ab.jpg
+2026-12-04 15:36:44 [INFO] [wikimedia] Saved (140/160): pcb_5e89fd2973e0.jpg
+2026-12-04 15:36:46 [INFO] [wikimedia] Saved (141/160): pcb_eb7efee8e14a.jpg
+2026-12-04 15:36:48 [INFO] [wikimedia] Saved (142/160): pcb_693183935495.jpg
+2026-12-04 15:36:50 [INFO] [wikimedia] Saved (143/160): pcb_674d049b90c6.jpg
+2026-12-04 15:36:52 [INFO] [wikimedia] Saved (144/160): pcb_b107eb982c54.jpg
+2026-12-04 15:36:53 [INFO] [wikimedia] Saved (145/160): pcb_bd1b69c9a155.jpg
+2026-12-04 15:36:56 [INFO] [wikimedia] Saved (146/160): pcb_b9c74f870347.jpg
+2026-12-04 15:36:57 [INFO] [wikimedia] Saved (147/160): pcb_a5a30f8f1bdf.jpg
+2026-12-04 15:36:59 [INFO] [wikimedia] Saved (148/160): pcb_0152d86c9e2d.jpg
+2026-12-04 15:37:01 [INFO] [wikimedia] Saved (149/160): pcb_2421c1a794bb.jpg
+2026-12-04 15:37:02 [INFO] [wikimedia] Saved (150/160): pcb_f15e6772fb4c.jpg
+2026-12-04 15:37:03 [INFO] [wikimedia] Saved (151/160): pcb_ae90d7ce57cf.jpg
+2026-12-04 15:37:04 [INFO] [wikimedia] Saved (152/160): pcb_e275991100b8.jpg
+2026-12-04 15:37:06 [INFO] [wikimedia] Saved (153/160): pcb_4407c98e507f.jpg
+2026-12-04 15:37:08 [INFO] [wikimedia] Saved (154/160): pcb_58e1ac8fa972.jpg
+2026-12-04 15:37:10 [INFO] [wikimedia] Saved (155/160): pcb_124a7d23bd97.jpg
+2026-12-04 15:37:12 [INFO] [wikimedia] Saved (156/160): pcb_7e6090d69044.jpg
+2026-12-04 15:37:16 [INFO] [wikimedia] Saved (157/160): pcb_2e6885783bde.jpg
+2026-12-04 15:37:17 [INFO] [wikimedia] Saved (158/160): pcb_ebd6caee09c2.jpg
+2026-12-04 15:37:19 [INFO] [wikimedia] Saved (159/160): pcb_09f6e88e18c8.jpg
+2026-12-04 15:37:22 [INFO] [wikimedia] Saved (160/160): pcb_91722bba8341.jpg
+2026-12-04 15:37:23 [INFO] Scraping complete. Total images: 160
+2026-12-04 15:37:27 [INFO] Annotation start: total=155, cached=5, pending=150
+2026-12-04 15:37:27 [INFO] Loading IDEA-Research/grounding-dino-tiny on CPU...
+2026-12-04 15:37:45 [INFO] Annotated [1/150] pcb_0063283b69e7.jpg (1280x532) -> 3 boxes in 11.18s
+2026-12-04 15:38:02 [INFO] Annotated [2/150] pcb_0152d86c9e2d.jpg (1280x960) -> 4 boxes in 16.75s
+2026-12-04 15:38:14 [INFO] Annotated [3/150] pcb_02d723ae3522.jpg (1280x611) -> 3 boxes in 11.83s
+2026-12-04 15:38:30 [INFO] Annotated [4/150] pcb_02db6d276f70.jpg (1280x853) -> 2 boxes in 15.74s
+2026-12-04 15:38:46 [INFO] Annotated [5/150] pcb_03ca97a1901e.jpg (1280x960) -> 4 boxes in 16.16s
+2026-12-04 15:39:04 [INFO] Annotated [6/150] pcb_079520668654.jpg (1280x1027) -> 2 boxes in 17.82s
+2026-12-04 15:39:21 [INFO] Annotated [7/150] pcb_09f6e88e18c8.jpg (1280x960) -> 3 boxes in 17.19s
+2026-12-04 15:39:36 [INFO] Annotated [8/150] pcb_0ae21b86408f.jpg (1280x1917) -> 3 boxes in 14.77s
+2026-12-04 15:39:53 [INFO] Annotated [9/150] pcb_0bdaa83f3c6e.jpg (1280x960) -> 4 boxes in 16.96s
+2026-12-04 15:40:10 [INFO] Annotated [10/150] pcb_0c81fd6c215c.jpg (1280x935) -> 1 boxes in 16.56s
+2026-12-04 15:40:20 [INFO] Annotated [11/150] pcb_0dc941bb947d.jpg (1844x701) -> 2 boxes in 10.29s
+2026-12-04 15:40:33 [INFO] Annotated [12/150] pcb_124a7d23bd97.jpg (1280x687) -> 3 boxes in 12.98s
+2026-12-04 15:40:52 [INFO] Annotated [13/150] pcb_1548a2b6a34f.jpg (1280x1077) -> 1 boxes in 18.71s
+2026-12-04 15:41:09 [INFO] Annotated [14/150] pcb_18045af58754.jpg (1280x1032) -> 4 boxes in 17.15s
+2026-12-04 15:41:24 [INFO] Annotated [15/150] pcb_18e81bdd25b4.jpg (1280x960) -> 5 boxes in 14.71s
+2026-12-04 15:41:39 [INFO] Annotated [16/150] pcb_1c8f68e16ce5.jpg (1280x848) -> 5 boxes in 15.77s
+2026-12-04 15:41:49 [INFO] Annotated [17/150] pcb_1df4ff61f719.jpg (1280x851) -> 0 boxes in 9.20s
+2026-12-04 15:41:57 [INFO] Annotated [18/150] pcb_1f88e5df9b28.jpg (1280x1707) -> 10 boxes in 8.62s
+2026-12-04 15:42:07 [INFO] Annotated [19/150] pcb_21d70add4450.jpg (1280x880) -> 3 boxes in 10.03s
+2026-12-04 15:42:15 [INFO] Annotated [20/150] pcb_22a9cb8eb810.jpg (1280x579) -> 3 boxes in 7.68s
+2026-12-04 15:42:32 [INFO] Annotated [21/150] pcb_240d50a973c0.jpg (1280x933) -> 1 boxes in 17.26s
+2026-12-04 15:42:46 [INFO] Annotated [22/150] pcb_2421c1a794bb.jpg (1280x720) -> 3 boxes in 13.85s
+2026-12-04 15:42:54 [INFO] Annotated [23/150] pcb_27bc17901dc2.jpg (2048x730) -> 4 boxes in 7.61s
+2026-12-04 15:43:02 [INFO] Annotated [24/150] pcb_27c151c14223.jpg (1280x1707) -> 5 boxes in 8.04s
+2026-12-04 15:43:12 [INFO] Annotated [25/150] pcb_280247548b71.jpg (1280x896) -> 0 boxes in 10.24s
+2026-12-04 15:43:28 [INFO] Annotated [26/150] pcb_28af27d6363f.jpg (1280x908) -> 2 boxes in 16.04s
+2026-12-04 15:43:45 [INFO] Annotated [27/150] pcb_28fe4aa14180.jpg (1280x1707) -> 4 boxes in 16.82s
+2026-12-04 15:44:03 [INFO] Annotated [28/150] pcb_2a954d6a0895.jpg (1280x1081) -> 2 boxes in 17.98s
+2026-12-04 15:44:12 [INFO] Annotated [29/150] pcb_2acd0ef67169.jpg (1280x854) -> 1 boxes in 8.49s
+2026-12-04 15:44:23 [INFO] Annotated [30/150] pcb_2e6885783bde.jpg (1280x1252) -> 1 boxes in 11.49s
+2026-12-04 15:44:33 [INFO] Annotated [31/150] pcb_32f0c79dc61a.jpg (1280x1099) -> 0 boxes in 10.20s
+2026-12-04 15:44:40 [INFO] Annotated [32/150] pcb_34e7ab8debf6.jpg (1280x791) -> 6 boxes in 6.99s
+2026-12-04 15:44:46 [INFO] Annotated [33/150] pcb_39551afe0433.jpg (1280x570) -> 0 boxes in 5.26s
+2026-12-04 15:44:54 [INFO] Annotated [34/150] pcb_39e6f1146039.jpg (1280x853) -> 3 boxes in 8.27s
+2026-12-04 15:45:05 [INFO] Annotated [35/150] pcb_3a4ac2870eed.jpg (1280x1275) -> 3 boxes in 11.04s
+2026-12-04 15:45:14 [INFO] Annotated [36/150] pcb_3ab24121ce35.jpg (1280x960) -> 4 boxes in 9.42s
+2026-12-04 15:45:26 [INFO] Annotated [37/150] pcb_3ed716dfe606.jpg (1280x964) -> 3 boxes in 11.77s
+2026-12-04 15:45:46 [INFO] Annotated [38/150] pcb_3ef433e7ff5f.jpg (1280x1251) -> 1 boxes in 19.98s
+2026-12-04 15:46:02 [INFO] Annotated [39/150] pcb_4258bdbcb2d1.jpg (1280x960) -> 3 boxes in 15.77s
+2026-12-04 15:46:17 [INFO] Annotated [40/150] pcb_4407c98e507f.jpg (1280x835) -> 2 boxes in 14.86s
+2026-12-04 15:46:35 [INFO] Annotated [41/150] pcb_44ac4918005e.jpg (1280x1481) -> 3 boxes in 18.37s
+2026-12-04 15:46:54 [INFO] Annotated [42/150] pcb_45c79aa5eb55.jpg (1280x1150) -> 2 boxes in 18.40s
+2026-12-04 15:47:10 [INFO] Annotated [43/150] pcb_466d2f43592d.jpg (1280x934) -> 3 boxes in 15.80s
+2026-12-04 15:47:26 [INFO] Annotated [44/150] pcb_46ff7b44daad.jpg (1280x1718) -> 2 boxes in 16.46s
+2026-12-04 15:47:46 [INFO] Annotated [45/150] pcb_48acc2d82113.jpg (1280x1215) -> 3 boxes in 20.04s
+2026-12-04 15:48:02 [INFO] Annotated [46/150] pcb_4c239777ed30.jpg (1280x960) -> 2 boxes in 15.95s
+2026-12-04 15:48:20 [INFO] Annotated [47/150] pcb_4e685bc54b53.jpg (1280x1031) -> 2 boxes in 18.04s
+2026-12-04 15:48:38 [INFO] Annotated [48/150] pcb_4ef348ff5cff.jpg (1280x974) -> 4 boxes in 17.58s
+2026-12-04 15:48:54 [INFO] Annotated [49/150] pcb_50c44dc8474a.jpg (1280x825) -> 6 boxes in 16.07s
+2026-12-04 15:49:07 [INFO] Annotated [50/150] pcb_54294fd886c9.jpg (1280x720) -> 4 boxes in 13.33s
+2026-12-04 15:49:24 [INFO] Annotated [51/150] pcb_58e1ac8fa972.jpg (1280x901) -> 4 boxes in 16.54s
+2026-12-04 15:49:45 [INFO] Annotated [52/150] pcb_5a7a24420781.jpg (1280x1280) -> 1 boxes in 20.75s
+2026-12-04 15:50:00 [INFO] Annotated [53/150] pcb_5c770ef3cdb9.jpg (1280x883) -> 3 boxes in 15.26s
+2026-12-04 15:50:17 [INFO] Annotated [54/150] pcb_5e89fd2973e0.jpg (1280x960) -> 0 boxes in 16.40s
+2026-12-04 15:50:38 [INFO] Annotated [55/150] pcb_674d049b90c6.jpg (1280x1324) -> 4 boxes in 21.61s
+2026-12-04 15:50:52 [INFO] Annotated [56/150] pcb_67999545707d.jpg (1280x719) -> 3 boxes in 14.23s
+2026-12-04 15:51:10 [INFO] Annotated [57/150] pcb_693183935495.jpg (1280x960) -> 2 boxes in 17.23s
+2026-12-04 15:51:54 [INFO] Annotated [58/150] pcb_69e960bb407e.jpg (1280x1258) -> 0 boxes in 44.08s
+2026-12-04 15:52:36 [INFO] Annotated [59/150] pcb_6abeeb32b029.jpg (1280x817) -> 1 boxes in 41.85s
+2026-12-04 15:53:33 [INFO] Annotated [60/150] pcb_6dd237dc76d6.jpg (1280x1135) -> 7 boxes in 56.99s
+2026-12-04 15:53:58 [INFO] Annotated [61/150] pcb_706854a39e4e.jpg (1280x850) -> 3 boxes in 24.70s
+2026-12-04 15:54:17 [INFO] Annotated [62/150] pcb_738c555355fb.jpg (1280x850) -> 2 boxes in 19.10s
+2026-12-04 15:54:53 [INFO] Annotated [63/150] pcb_76b2c53a4270.jpg (1280x1035) -> 6 boxes in 36.11s
+2026-12-04 15:55:40 [INFO] Annotated [64/150] pcb_79ddc962a61e.jpg (1280x1925) -> 6 boxes in 46.81s
+2026-12-04 15:56:22 [INFO] Annotated [65/150] pcb_7a44846827b1.jpg (1280x1517) -> 5 boxes in 41.97s
+2026-12-04 15:56:52 [INFO] Annotated [66/150] pcb_7b0094ef42bc.jpg (1280x1909) -> 14 boxes in 30.19s
+2026-12-04 15:57:33 [INFO] Annotated [67/150] pcb_7b81a236d07f.jpg (1280x854) -> 2 boxes in 40.61s
+2026-12-04 15:57:59 [INFO] Annotated [68/150] pcb_7cf6c015e772.jpg (1280x860) -> 17 boxes in 25.75s
+2026-12-04 15:58:16 [INFO] Annotated [69/150] pcb_7d1b97f42cf6.jpg (1280x962) -> 4 boxes in 17.41s
+2026-12-04 15:58:31 [INFO] Annotated [70/150] pcb_7e2d3fcffdfd.jpg (1280x1707) -> 3 boxes in 14.81s
+2026-12-04 15:58:47 [INFO] Annotated [71/150] pcb_7e6090d69044.jpg (1280x1392) -> 2 boxes in 15.62s
+2026-12-04 15:59:01 [INFO] Annotated [72/150] pcb_7f15a0676243.jpg (1280x960) -> 3 boxes in 14.41s
+2026-12-04 15:59:15 [INFO] Annotated [73/150] pcb_7fa18d6af720.jpg (1280x960) -> 4 boxes in 14.01s
+2026-12-04 15:59:28 [INFO] Annotated [74/150] pcb_805bf9165629.jpg (1280x808) -> 1 boxes in 12.77s
+2026-12-04 15:59:43 [INFO] Annotated [75/150] pcb_81387a2a40d4.jpg (1280x961) -> 1 boxes in 14.96s
+2026-12-04 15:59:58 [INFO] Annotated [76/150] pcb_8255aec94c6a.jpg (1280x853) -> 0 boxes in 15.29s
+2026-12-04 16:00:13 [INFO] Annotated [77/150] pcb_832646743020.jpg (1280x853) -> 4 boxes in 14.67s
+2026-12-04 16:00:57 [INFO] Annotated [78/150] pcb_8508c564b25d.jpg (1280x994) -> 4 boxes in 44.41s
+2026-12-04 16:01:20 [INFO] Annotated [79/150] pcb_8b884086e642.jpg (1280x1917) -> 2 boxes in 22.95s
+2026-12-04 16:02:01 [INFO] Annotated [80/150] pcb_8dade9dcc93e.jpg (1280x1280) -> 2 boxes in 40.46s
+2026-12-04 16:02:44 [INFO] Annotated [81/150] pcb_8f0d783f39ae.jpg (1280x965) -> 8 boxes in 41.92s
+2026-12-04 16:03:08 [INFO] Annotated [82/150] pcb_908f8876a557.jpg (1280x713) -> 0 boxes in 24.17s
+2026-12-04 16:04:10 [INFO] Annotated [83/150] pcb_9171ac184374.jpg (1280x1640) -> 3 boxes in 62.35s
+2026-12-04 16:04:45 [INFO] Annotated [84/150] pcb_91722bba8341.jpg (1280x1600) -> 3 boxes in 34.67s
+2026-12-04 16:05:14 [INFO] Annotated [85/150] pcb_9223283d39ca.jpg (1280x1707) -> 3 boxes in 29.23s
+2026-12-04 16:05:29 [INFO] Annotated [86/150] pcb_94de9c366fa8.jpg (1280x614) -> 8 boxes in 14.85s
+2026-12-04 16:06:07 [INFO] Annotated [87/150] pcb_957b8690f811.jpg (1280x853) -> 2 boxes in 37.43s
+2026-12-04 16:06:44 [INFO] Annotated [88/150] pcb_96775e4ff7cb.jpg (1280x1377) -> 1 boxes in 36.84s
+2026-12-04 16:07:04 [INFO] Annotated [89/150] pcb_9aa0c4ca71a8.jpg (1280x960) -> 3 boxes in 20.35s
+2026-12-04 16:07:23 [INFO] Annotated [90/150] pcb_9cc86d4880ff.jpg (1280x960) -> 3 boxes in 18.86s
+2026-12-04 16:07:39 [INFO] Annotated [91/150] pcb_9e438d9cd7be.jpg (1280x720) -> 5 boxes in 15.97s
+2026-12-04 16:07:58 [INFO] Annotated [92/150] pcb_9ed3c707f120.jpg (1280x1707) -> 8 boxes in 18.73s
+2026-12-04 16:08:16 [INFO] Annotated [93/150] pcb_a28f78f3d13a.jpg (1280x960) -> 2 boxes in 18.60s
+2026-12-04 16:08:35 [INFO] Annotated [94/150] pcb_a4a5efb7c5f6.jpg (1280x1004) -> 3 boxes in 18.72s
+2026-12-04 16:08:46 [INFO] Annotated [95/150] pcb_a5a30f8f1bdf.jpg (1280x536) -> 5 boxes in 10.82s
+2026-12-04 16:08:58 [INFO] Annotated [96/150] pcb_a849491d43ba.jpg (1280x596) -> 2 boxes in 11.77s
+2026-12-04 16:09:14 [INFO] Annotated [97/150] pcb_ade39be17764.jpg (1280x1707) -> 2 boxes in 16.64s
+2026-12-04 16:09:35 [INFO] Annotated [98/150] pcb_ae13e5548687.jpg (1280x960) -> 5 boxes in 20.39s
+2026-12-04 16:09:49 [INFO] Annotated [99/150] pcb_ae1e62b09ff6.jpg (1280x750) -> 3 boxes in 13.88s
+2026-12-04 16:10:03 [INFO] Annotated [100/150] pcb_ae90d7ce57cf.jpg (1280x835) -> 5 boxes in 14.41s
+2026-12-04 16:10:21 [INFO] Annotated [101/150] pcb_b0ce85de5171.jpg (1280x1705) -> 5 boxes in 17.42s
+2026-12-04 16:10:35 [INFO] Annotated [102/150] pcb_b107eb982c54.jpg (1280x2274) -> 3 boxes in 13.77s
+2026-12-04 16:10:50 [INFO] Annotated [103/150] pcb_b1ef1bae8a34.jpg (1280x861) -> 10 boxes in 15.82s
+2026-12-04 16:11:05 [INFO] Annotated [104/150] pcb_b38c1cc8ef01.jpg (1280x686) -> 0 boxes in 14.23s
+2026-12-04 16:11:24 [INFO] Annotated [105/150] pcb_b3d42f63d821.jpg (1280x960) -> 6 boxes in 19.43s
+2026-12-04 16:11:38 [INFO] Annotated [106/150] pcb_b51e6918b78b.jpg (1280x591) -> 1 boxes in 13.57s
+2026-12-04 16:11:49 [INFO] Annotated [107/150] pcb_b9c74f870347.jpg (1280x4164) -> 3 boxes in 10.78s
+2026-12-04 16:12:04 [INFO] Annotated [108/150] pcb_bb0a1929762b.jpg (1280x2278) -> 2 boxes in 15.29s
+2026-12-04 16:12:23 [INFO] Annotated [109/150] pcb_bcf392603da7.jpg (1280x1819) -> 2 boxes in 18.90s
+2026-12-04 16:12:42 [INFO] Annotated [110/150] pcb_bd1b69c9a155.jpg (1280x850) -> 5 boxes in 18.71s
+2026-12-04 16:13:01 [INFO] Annotated [111/150] pcb_c89ae3a876ab.jpg (1280x949) -> 0 boxes in 19.32s
+2026-12-04 16:13:17 [INFO] Annotated [112/150] pcb_c9c7e4f89aad.jpg (1280x852) -> 3 boxes in 15.68s
+2026-12-04 16:13:29 [INFO] Annotated [113/150] pcb_cb1d60f35311.jpg (1280x656) -> 0 boxes in 12.57s
+2026-12-04 16:13:45 [INFO] Annotated [114/150] pcb_cb7785404a3b.jpg (1280x851) -> 3 boxes in 15.37s
+2026-12-04 16:14:02 [INFO] Annotated [115/150] pcb_cf5628428c43.jpg (1280x1707) -> 2 boxes in 17.27s
+2026-12-04 16:14:18 [INFO] Annotated [116/150] pcb_d0f9c83c26e1.jpg (1280x960) -> 1 boxes in 15.59s
+2026-12-04 16:14:29 [INFO] Annotated [117/150] pcb_d1728a3106b6.jpg (1280x686) -> 3 boxes in 11.83s
+2026-12-04 16:14:45 [INFO] Annotated [118/150] pcb_da5893d4e26e.jpg (1280x960) -> 9 boxes in 15.02s
+2026-12-04 16:15:03 [INFO] Annotated [119/150] pcb_dbff586588bb.jpg (1280x1228) -> 2 boxes in 18.12s
+2026-12-04 16:15:17 [INFO] Annotated [120/150] pcb_ddab0f4d5682.jpg (1280x960) -> 3 boxes in 14.55s
+2026-12-04 16:15:31 [INFO] Annotated [121/150] pcb_dece7e895887.jpg (1280x852) -> 0 boxes in 13.70s
+2026-12-04 16:15:45 [INFO] Annotated [122/150] pcb_e275991100b8.jpg (1280x835) -> 1 boxes in 13.39s
+2026-12-04 16:15:59 [INFO] Annotated [123/150] pcb_e2ab2c06022f.jpg (1280x960) -> 4 boxes in 14.80s
+2026-12-04 16:16:16 [INFO] Annotated [124/150] pcb_e4d4c35e9d75.jpg (1280x1127) -> 4 boxes in 16.92s
+2026-12-04 16:16:31 [INFO] Annotated [125/150] pcb_e5e8a82e7928.jpg (1280x955) -> 3 boxes in 15.03s
+2026-12-04 16:16:46 [INFO] Annotated [126/150] pcb_e5f920141d07.jpg (1280x960) -> 2 boxes in 14.45s
+2026-12-04 16:17:02 [INFO] Annotated [127/150] pcb_e7356645f930.jpg (1280x1027) -> 4 boxes in 15.65s
+2026-12-04 16:17:17 [INFO] Annotated [128/150] pcb_e94f0a392ff7.jpg (1280x960) -> 5 boxes in 15.27s
+2026-12-04 16:17:35 [INFO] Annotated [129/150] pcb_e9fc91379057.jpg (1280x1372) -> 1 boxes in 17.94s
+2026-12-04 16:17:50 [INFO] Annotated [130/150] pcb_eb7efee8e14a.jpg (1280x960) -> 3 boxes in 15.00s
+2026-12-04 16:18:06 [INFO] Annotated [131/150] pcb_eba21cb81775.jpg (1280x1665) -> 7 boxes in 15.91s
+2026-12-04 16:18:20 [INFO] Annotated [132/150] pcb_ebd6caee09c2.jpg (1280x1933) -> 4 boxes in 14.06s
+2026-12-04 16:18:36 [INFO] Annotated [133/150] pcb_ed1c6e012478.jpg (1280x1280) -> 10 boxes in 15.58s
+2026-12-04 16:18:54 [INFO] Annotated [134/150] pcb_edaa49fa7a62.jpg (1280x1288) -> 3 boxes in 17.88s
+2026-12-04 16:19:04 [INFO] Annotated [135/150] pcb_ee22ca1bfcb1.jpg (1280x1707) -> 1 boxes in 10.69s
+2026-12-04 16:19:19 [INFO] Annotated [136/150] pcb_ee767a89910d.jpg (1280x960) -> 4 boxes in 14.69s
+2026-12-04 16:19:32 [INFO] Annotated [137/150] pcb_f15e6772fb4c.jpg (1280x835) -> 3 boxes in 12.94s
+2026-12-04 16:19:47 [INFO] Annotated [138/150] pcb_f1ccb4a09017.jpg (1280x960) -> 4 boxes in 14.97s
+2026-12-04 16:19:59 [INFO] Annotated [139/150] pcb_f24289ce4b44.jpg (1280x720) -> 1 boxes in 12.14s
+2026-12-04 16:20:15 [INFO] Annotated [140/150] pcb_f2558d311f20.jpg (1280x979) -> 7 boxes in 15.30s
+2026-12-04 16:20:29 [INFO] Annotated [141/150] pcb_f36dc3af3735.jpg (1280x2080) -> 3 boxes in 14.13s
+2026-12-04 16:20:43 [INFO] Annotated [142/150] pcb_f689ad9b69cf.jpg (1280x924) -> 6 boxes in 14.66s
+2026-12-04 16:21:00 [INFO] Annotated [143/150] pcb_f7a9deb891d2.jpg (1280x1100) -> 1 boxes in 16.59s
+2026-12-04 16:21:10 [INFO] Annotated [144/150] pcb_f7cd77edf966.jpg (1280x579) -> 1 boxes in 10.01s
+2026-12-04 16:21:25 [INFO] Annotated [145/150] pcb_f9141ef0e72e.jpg (1280x1671) -> 3 boxes in 15.07s
+2026-12-04 16:21:40 [INFO] Annotated [146/150] pcb_f9191adb07df.jpg (1280x960) -> 6 boxes in 14.54s
+2026-12-04 16:21:58 [INFO] Annotated [147/150] pcb_fce927b4466c.jpg (1280x1280) -> 0 boxes in 18.49s
+2026-12-04 16:22:13 [INFO] Annotated [148/150] pcb_fd227f3621ea.jpg (1280x930) -> 7 boxes in 14.51s
+2026-12-04 16:22:25 [INFO] Annotated [149/150] pcb_feb58c14b50b.jpg (1280x720) -> 2 boxes in 12.37s
+2026-12-04 16:22:43 [INFO] Annotated [150/150] pcb_ffa0f0c094e3.jpg (1280x1438) -> 5 boxes in 17.61s
+2026-12-04 16:22:43 [INFO] COCO saved to outputs\annotations.json | images=155 | annotations=506 | mean_time=20.88s/img | class_counts={'connector': 279, 'chip': 84, 'capacitor': 143}
