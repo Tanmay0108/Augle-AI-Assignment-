@@ -173,7 +173,17 @@ def _embedder() -> Any:
     return SentenceTransformer(EMBEDDING_MODEL, device="cpu")
 
 
-def build_vector_store(chunks: list[dict[str, Any]], path: str | Path = VECTOR_PATH, source_hash: str = "") -> Any:
+def load_embedding_model() -> Any:
+    """Load the configured sentence-transformer on CPU."""
+    return _embedder()
+
+
+def build_vector_store(
+    chunks: list[dict[str, Any]],
+    path: str | Path = VECTOR_PATH,
+    source_hash: str = "",
+    embedding_model: Any | None = None,
+) -> Any:
     """Build or reuse the persistent Chroma or NumPy index."""
     store_path = Path(path)
     store_path.mkdir(parents=True, exist_ok=True)
@@ -191,7 +201,7 @@ def build_vector_store(chunks: list[dict[str, Any]], path: str | Path = VECTOR_P
         except Exception:
             pass
 
-    model = _embedder()
+    model = embedding_model if embedding_model is not None else _embedder()
     texts = [chunk["text"] for chunk in chunks]
     embeddings = np.asarray(model.encode(texts, normalize_embeddings=True, show_progress_bar=False), dtype=np.float32)
     try:
@@ -215,15 +225,28 @@ def build_vector_store(chunks: list[dict[str, Any]], path: str | Path = VECTOR_P
     return ChromaCosineStore(collection)
 
 
-def build_index(coco_path: str | Path = DEFAULT_COCO_PATH, metrics_path: str | Path = DEFAULT_METRICS_PATH, vector_path: str | Path = VECTOR_PATH) -> Any:
+def build_index(
+    coco_path: str | Path = DEFAULT_COCO_PATH,
+    metrics_path: str | Path = DEFAULT_METRICS_PATH,
+    vector_path: str | Path = VECTOR_PATH,
+    embedding_model: Any | None = None,
+) -> Any:
     """Load sources, chunk them, and create or reuse the vector index."""
     sources = load_audit_sources(coco_path, metrics_path)
-    return build_vector_store(chunk_documents(sources), vector_path, sources["source_hash"])
+    return build_vector_store(
+        chunk_documents(sources), vector_path, sources["source_hash"], embedding_model
+    )
 
 
-def retrieve_context(query: str, vector_store: Any, top_k: int = 6, rerank: bool = False) -> list[dict[str, Any]]:
+def retrieve_context(
+    query: str,
+    vector_store: Any,
+    top_k: int = 6,
+    rerank: bool = False,
+    embedding_model: Any | None = None,
+) -> list[dict[str, Any]]:
     """Retrieve dense matches and optionally rerank them with a cross-encoder."""
-    model = _embedder()
+    model = embedding_model if embedding_model is not None else _embedder()
     query_embedding = np.asarray(model.encode(QUERY_PREFIX + query, normalize_embeddings=True, show_progress_bar=False), dtype=np.float32)
     results = vector_store.query(query_embedding, max(top_k, 20) if rerank else top_k)
     if rerank and results:
@@ -272,6 +295,26 @@ def class_imbalance_report(coco_path: str | Path = DEFAULT_COCO_PATH, *, coco: d
     ratio = counts[most] / counts[least] if counts[least] else None
     verdict = f"Class imbalance ratio is {ratio:.2f}:1 ({most} vs {least}); " + ("class distribution is substantially imbalanced." if ratio is not None and ratio >= 3 else "class distribution is not severely imbalanced.")
     return {"classes": rows, "imbalance_ratio": ratio, "most_common": most, "least_common": least, "verdict": verdict}
+
+
+def images_without_annotations(
+    coco_path: str | Path = DEFAULT_COCO_PATH,
+    *,
+    coco: dict[str, Any] | None = None,
+) -> dict[str, Any]:
+    """Count COCO images that have no linked annotation records."""
+    data = coco if coco is not None else load_coco(coco_path)
+    annotated_ids = {item.get("image_id") for item in data.get("annotations", [])}
+    empty_images = [
+        item
+        for item in data.get("images", [])
+        if item.get("id") not in annotated_ids
+    ]
+    return {
+        "count": len(empty_images),
+        "image_ids": [item.get("id") for item in empty_images],
+        "file_names": [item.get("file_name") for item in empty_images],
+    }
 
 
 def bbox_area_stats(category: str | None = None, *, coco_path: str | Path = DEFAULT_COCO_PATH, coco: dict[str, Any] | None = None) -> dict[str, Any]:
@@ -325,6 +368,7 @@ TOOL_SCHEMAS = [
     {"type": "function", "function": {"name": "class_imbalance_report", "description": "Compute per-class counts, percentages, imbalance ratio and verdict.", "parameters": {"type": "object", "properties": {}, "required": []}}},
     {"type": "function", "function": {"name": "bbox_area_stats", "description": "Compute bbox area distribution statistics.", "parameters": {"type": "object", "properties": {"category": {"type": ["string", "null"]}}, "required": []}}},
     {"type": "function", "function": {"name": "training_summary", "description": "Summarize metrics log or report its absence.", "parameters": {"type": "object", "properties": {}, "required": []}}},
+    {"type": "function", "function": {"name": "images_without_annotations", "description": "Count images that have no annotations.", "parameters": {"type": "object", "properties": {}, "required": []}}},
 ]
 
 
@@ -333,6 +377,8 @@ def _dispatch_tool(name: str, arguments: dict[str, Any], coco: dict[str, Any], m
         return find_small_boxes(max_relative_area=float(arguments.get("max_relative_area", 0.005)), category=arguments.get("category"), coco=coco)
     if name == "class_imbalance_report":
         return class_imbalance_report(coco=coco)
+    if name == "images_without_annotations":
+        return images_without_annotations(coco=coco)
     if name == "bbox_area_stats":
         return bbox_area_stats(category=arguments.get("category"), coco=coco)
     if name == "training_summary":
@@ -340,12 +386,28 @@ def _dispatch_tool(name: str, arguments: dict[str, Any], coco: dict[str, Any], m
     raise ValueError(f"Unknown tool: {name}")
 
 
-def ask(question: str, coco_path: str | Path = DEFAULT_COCO_PATH, metrics_path: str | Path = DEFAULT_METRICS_PATH, vector_store: Any | None = None, rerank: bool = False, top_k: int = 6) -> dict[str, Any]:
+def ask(
+    question: str,
+    coco_path: str | Path = DEFAULT_COCO_PATH,
+    metrics_path: str | Path = DEFAULT_METRICS_PATH,
+    vector_store: Any | None = None,
+    rerank: bool = False,
+    top_k: int = 6,
+    embedding_model: Any | None = None,
+) -> dict[str, Any]:
     """Answer a question using retrieved evidence and Groq native tool calls."""
     started = time.perf_counter()
     coco_file, metrics_file = Path(coco_path), Path(metrics_path)
-    store = vector_store if vector_store is not None else build_index(coco_file, metrics_file)
-    retrieved = retrieve_context(question, store, top_k=top_k, rerank=rerank)
+    store = vector_store if vector_store is not None else build_index(
+        coco_file, metrics_file, embedding_model=embedding_model
+    )
+    retrieved = retrieve_context(
+        question,
+        store,
+        top_k=top_k,
+        rerank=rerank,
+        embedding_model=embedding_model,
+    )
     context = "\n\n".join(f"[{item['chunk_id']}] {item['text']}" for item in retrieved)
     messages: list[dict[str, Any]] = [{"role": "system", "content": "Answer ONLY from retrieved chunks and tool outputs. Cite chunk_ids for retrieved claims. Never do arithmetic yourself; use tools for calculations. If evidence is missing, say exactly 'not found in the data'."}, {"role": "user", "content": f"Retrieved evidence:\n{context}\n\nQuestion: {question}"}]
     tool_calls: list[dict[str, Any]] = []
