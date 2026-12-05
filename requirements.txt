@@ -53,6 +53,7 @@ sentence-transformers
 chromadb
 groq
 python-dotenv
+tensorboard==2.22.0
 pytest
 streamlit
 plotly
